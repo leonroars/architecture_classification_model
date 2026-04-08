@@ -1,0 +1,10 @@
+# MacOS
+.DS_Store
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/
+
+# Dataset 
+# (Over 5,000 images, ignored to prevent heavy git push and GitHub size limits)
+testdataset/
